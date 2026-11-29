@@ -196,7 +196,9 @@ Be able to choose and use standard-library containers and algorithms without rei
 - [x] Namespaces and basic name lookup — introductory practice
 - [x] Namespace aliases — introductory practice
 - [x] Argument-dependent lookup (ADL) — introductory practice
-- [ ] Class templates
+- [x] Class templates — introductory practice
+- [x] Singly linked lists using class templates — introductory practice
+- [x] Array accumulation using pointer ranges — introductory practice
 - [ ] Lambda expressions
 - [ ] Error handling design
 - [ ] Basic automated testing
@@ -455,6 +457,7 @@ syntax
 
 - Main book: *Modern C++: Learn Only What You Need* (*필요한 것만 골라 배우는 모던 C++*)
 - Supplementary material: *Do it! C++ Complete Guide* (*Do it! C++ 완전 정복*)
+- Completed textbook: *명품 C++ 프로그래밍* — all chapters completed (self-reported)
 
 ## Environment
 
@@ -478,7 +481,11 @@ cpp20_practice/
 ├── stl/
 ├── modern_cpp/
 │   ├── README.md
-│   └── day_14/
+│   ├── day14_function_templates/
+│   │   └── README.md
+│   ├── day15/
+│   │   └── README.md
+│   └── day16/
 │       └── README.md
 │
 ├── coding_test/
@@ -540,11 +547,13 @@ The purpose of coding-test practice is problem solving, not excessive documentat
 
 **Current stage:** Stage 4 — Modern C++ Foundations (introductory)
 
-**Current topic:** Day 15 — Templates, namespaces, and argument-dependent lookup
+**Latest recorded topic:** Day 16 — Class Templates and Array Accumulation
 
-**Current exercise:** Template error handling, mixed types, abbreviated templates, namespace lookup, and ADL
+**Latest recorded exercise:** Linked-list nodes, list management, and array accumulation using pointer ranges
 
-**Next milestone:** Continue the next modern C++ language topic and reinforce function lookup rules through practice.
+**Next milestone:** Continue with iterator practice and type deduction / type definitions.
+
+**Textbook progress:** Completed *명품 C++ 프로그래밍* and resumed *Modern C++: Learn Only What You Need*.
 
 Completed introductory topics include:
 
@@ -573,7 +582,10 @@ Completed introductory topics include:
 - namespaces, aliases, and name lookup,
 - argument-dependent lookup (ADL),
 - perfect forwarding with `std::forward`,
-- and ordinary rvalue references.
+- ordinary rvalue references,
+- class templates and linked-list nodes,
+- linked-list construction, appending, and destruction,
+- and array accumulation using pointer ranges.
 
 ## Coding Test
 
@@ -615,8 +627,9 @@ Detailed study logs are split by learning stage.
 
 ### Modern C++
 
-- [Day 14 — Function Templates and Forwarding References](modern_cpp/day_14/)
-- [Day 15 — Templates, Namespaces, and ADL](modern_cpp/day_15/)
+- [Day 14 — Function Templates and Forwarding References](modern_cpp/day14_function_templates/)
+- [Day 15 — Templates, Namespaces, and ADL](modern_cpp/day15/)
+- [Day 16 — Class Templates and Array Accumulation](modern_cpp/day16/)
 
 Coding-test progress is maintained separately in:
 

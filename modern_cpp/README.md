@@ -1,8 +1,8 @@
 # Modern C++
 
-This directory contains study records for modern C++ language features that build on the fundamentals completed in `basics/`.
+This directory contains study records for modern C++ language features that build on the fundamentals completed in `Basics/`.
 
-Day 01 through Day 13 remain under `basics/`. Starting with Day 14, study sessions that focus primarily on modern C++ language mechanics are recorded here.
+Day 01 through Day 13 remain under `Basics/`. Starting with Day 14, study sessions that focus primarily on modern C++ language mechanics are recorded here.
 
 ## Learning Objectives
 
@@ -23,13 +23,15 @@ This stage focuses on:
 ```text
 modern_cpp/
 ├── README.md
-├── day_14/
+├── day14_function_templates/
 │   ├── README.md
 │   ├── practice.cpp
 │   └── main.cpp
-└── day_15/
-    ├── README.md
-    └── practice.cpp
+├── day15/
+│   ├── README.md
+│   └── practice.cpp
+└── day16/
+    └── README.md
 ```
 
 A study day may contain only the files that are useful for that session.
@@ -80,7 +82,10 @@ Records:
 - [x] Argument-dependent lookup (ADL)
 - [x] Qualified vs. unqualified function calls
 - [ ] Continue template deduction rules
-- [ ] Class templates
+- [x] Class templates — introductory practice
+- [x] Linked-list nodes and list management — introductory practice
+- [x] Array accumulation and pointer arithmetic — introductory practice
+- [ ] Custom iterators — further practice
 - [ ] Copy semantics
 - [ ] Move semantics in greater depth
 - [ ] Rule of Zero / Rule of Five
@@ -88,13 +93,16 @@ Records:
 
 ## Learning Log
 
-- [Day 14 — Function Templates and Forwarding References](day_14/)
-- [Day 15 — Templates, Namespaces, and ADL](day_15/)
+- [Day 14 — Function Templates and Forwarding References](day14_function_templates/)
+- [Day 15 — Templates, Namespaces, and ADL](day15/)
+- [Day 16 — Class Templates and Array Accumulation](day16/)
 
 ## Current Progress
 
-**Current day:** Day 15
+**Latest recorded day:** Day 16
 
-**Current topic:** Template error handling, return type deduction, abbreviated templates, namespaces, name lookup, and ADL
+**Latest recorded topic:** Class templates, linked lists, and array accumulation
 
-**Next milestone:** Continue the next modern C++ language topic and reinforce function lookup rules through practice.
+**Next milestone:** Continue iterator practice and type deduction / type definitions.
+
+**Textbook progress:** Completed *명품 C++ 프로그래밍* and resumed *Modern C++: Learn Only What You Need*.
