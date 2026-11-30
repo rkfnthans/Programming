@@ -199,6 +199,11 @@ Be able to choose and use standard-library containers and algorithms without rei
 - [x] Class templates — introductory practice
 - [x] Singly linked lists using class templates — introductory practice
 - [x] Array accumulation using pointer ranges — introductory practice
+- [x] Automatic variable type deduction with `auto`
+- [x] Expression types with `decltype`
+- [x] Exact type deduction with `decltype(auto)` — introductory practice
+- [x] Dependent type aliases in class templates
+- [x] Preserving `operator[]` return types — introductory practice
 - [ ] Lambda expressions
 - [ ] Error handling design
 - [ ] Basic automated testing
@@ -485,7 +490,9 @@ cpp20_practice/
 │   │   └── README.md
 │   ├── day15/
 │   │   └── README.md
-│   └── day16/
+│   ├── day16/
+│   │   └── README.md
+│   └── day17/
 │       └── README.md
 │
 ├── coding_test/
@@ -547,11 +554,11 @@ The purpose of coding-test practice is problem solving, not excessive documentat
 
 **Current stage:** Stage 4 — Modern C++ Foundations (introductory)
 
-**Latest recorded topic:** Day 16 — Class Templates and Array Accumulation
+**Latest recorded topic:** Day 17 — Type Deduction and Type Definition
 
-**Latest recorded exercise:** Linked-list nodes, list management, and array accumulation using pointer ranges
+**Latest recorded exercise:** Automatic variable types, expression types, dependent type aliases, and return-type preservation in a vector wrapper
 
-**Next milestone:** Continue with iterator practice and type deduction / type definitions.
+**Next milestone:** Continue type deduction and type definitions, with further iterator practice as needed.
 
 **Textbook progress:** Completed *명품 C++ 프로그래밍* and resumed *Modern C++: Learn Only What You Need*.
 
@@ -585,7 +592,10 @@ Completed introductory topics include:
 - ordinary rvalue references,
 - class templates and linked-list nodes,
 - linked-list construction, appending, and destruction,
-- and array accumulation using pointer ranges.
+- array accumulation using pointer ranges,
+- automatic variable type deduction and expression types,
+- `decltype(auto)` and dependent type aliases,
+- and return-type preservation in a vector wrapper.
 
 ## Coding Test
 
@@ -630,6 +640,7 @@ Detailed study logs are split by learning stage.
 - [Day 14 — Function Templates and Forwarding References](modern_cpp/day14_function_templates/)
 - [Day 15 — Templates, Namespaces, and ADL](modern_cpp/day15/)
 - [Day 16 — Class Templates and Array Accumulation](modern_cpp/day16/)
+- [Day 17 — Type Deduction and Type Definition](modern_cpp/day17/)
 
 Coding-test progress is maintained separately in:
 

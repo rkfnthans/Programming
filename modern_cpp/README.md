@@ -30,7 +30,9 @@ modern_cpp/
 ├── day15/
 │   ├── README.md
 │   └── practice.cpp
-└── day16/
+├── day16/
+│   └── README.md
+└── day17/
     └── README.md
 ```
 
@@ -85,6 +87,11 @@ Records:
 - [x] Class templates — introductory practice
 - [x] Linked-list nodes and list management — introductory practice
 - [x] Array accumulation and pointer arithmetic — introductory practice
+- [x] Automatic variable type deduction with `auto`
+- [x] Expression types with `decltype`
+- [x] `decltype(auto)` and reference preservation
+- [x] Dependent type aliases (`using` and `typename`)
+- [x] Preserving `operator[]` return types — introductory practice
 - [ ] Custom iterators — further practice
 - [ ] Copy semantics
 - [ ] Move semantics in greater depth
@@ -96,13 +103,14 @@ Records:
 - [Day 14 — Function Templates and Forwarding References](day14_function_templates/)
 - [Day 15 — Templates, Namespaces, and ADL](day15/)
 - [Day 16 — Class Templates and Array Accumulation](day16/)
+- [Day 17 — Type Deduction and Type Definition](day17/)
 
 ## Current Progress
 
-**Latest recorded day:** Day 16
+**Latest recorded day:** Day 17
 
-**Latest recorded topic:** Class templates, linked lists, and array accumulation
+**Latest recorded topic:** Type deduction and type definition (`auto`, `decltype`, `decltype(auto)`, and dependent type aliases)
 
-**Next milestone:** Continue iterator practice and type deduction / type definitions.
+**Next milestone:** Continue type deduction and type definitions, with further iterator practice as needed.
 
 **Textbook progress:** Completed *명품 C++ 프로그래밍* and resumed *Modern C++: Learn Only What You Need*.
