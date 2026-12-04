@@ -196,14 +196,7 @@ Be able to choose and use standard-library containers and algorithms without rei
 - [x] Namespaces and basic name lookup — introductory practice
 - [x] Namespace aliases — introductory practice
 - [x] Argument-dependent lookup (ADL) — introductory practice
-- [x] Class templates — introductory practice
-- [x] Singly linked lists using class templates — introductory practice
-- [x] Array accumulation using pointer ranges — introductory practice
-- [x] Automatic variable type deduction with `auto`
-- [x] Expression types with `decltype`
-- [x] Exact type deduction with `decltype(auto)` — introductory practice
-- [x] Dependent type aliases in class templates
-- [x] Preserving `operator[]` return types — introductory practice
+- [ ] Class templates
 - [ ] Lambda expressions
 - [ ] Error handling design
 - [ ] Basic automated testing
@@ -462,7 +455,6 @@ syntax
 
 - Main book: *Modern C++: Learn Only What You Need* (*필요한 것만 골라 배우는 모던 C++*)
 - Supplementary material: *Do it! C++ Complete Guide* (*Do it! C++ 완전 정복*)
-- Completed textbook: *명품 C++ 프로그래밍* — all chapters completed (self-reported)
 
 ## Environment
 
@@ -487,12 +479,8 @@ cpp20_practice/
 ├── modern_cpp/
 │   ├── README.md
 │   ├── day14_function_templates/
-│   │   └── README.md
 │   ├── day15/
-│   │   └── README.md
-│   ├── day16/
-│   │   └── README.md
-│   └── day17/
+│   └── day18/
 │       └── README.md
 │
 ├── coding_test/
@@ -554,13 +542,11 @@ The purpose of coding-test practice is problem solving, not excessive documentat
 
 **Current stage:** Stage 4 — Modern C++ Foundations (introductory)
 
-**Latest recorded topic:** Day 17 — Type Deduction and Type Definition
+**Current topic:** Day 18 — Class template argument deduction and full template specialization
 
-**Latest recorded exercise:** Automatic variable types, expression types, dependent type aliases, and return-type preservation in a vector wrapper
+**Current exercise:** `vec` initialization and Forge-inspired `CellProperty` specialization, including shared constructor/setter validation.
 
-**Next milestone:** Continue type deduction and type definitions, with further iterator practice as needed.
-
-**Textbook progress:** Completed *명품 C++ 프로그래밍* and resumed *Modern C++: Learn Only What You Need*.
+**Next milestone:** Practice bitwise operations before returning to the `vector<bool>` specialization and proxy class example.
 
 Completed introductory topics include:
 
@@ -590,12 +576,11 @@ Completed introductory topics include:
 - argument-dependent lookup (ADL),
 - perfect forwarding with `std::forward`,
 - ordinary rvalue references,
-- class templates and linked-list nodes,
-- linked-list construction, appending, and destruction,
-- array accumulation using pointer ranges,
-- automatic variable type deduction and expression types,
-- `decltype(auto)` and dependent type aliases,
-- and return-type preservation in a vector wrapper.
+- class template argument deduction (CTAD),
+- member initializer lists and dynamic array allocation review,
+- `std::initializer_list` and `std::copy` review,
+- full class template specialization,
+- and shared constructor/setter validation logic.
 
 ## Coding Test
 
@@ -639,8 +624,7 @@ Detailed study logs are split by learning stage.
 
 - [Day 14 — Function Templates and Forwarding References](modern_cpp/day14_function_templates/)
 - [Day 15 — Templates, Namespaces, and ADL](modern_cpp/day15/)
-- [Day 16 — Class Templates and Array Accumulation](modern_cpp/day16/)
-- [Day 17 — Type Deduction and Type Definition](modern_cpp/day17/)
+- [Day 18 — Class Template Argument Deduction and Full Specialization](modern_cpp/day18/)
 
 Coding-test progress is maintained separately in:
 

@@ -1,8 +1,8 @@
 # Modern C++
 
-This directory contains study records for modern C++ language features that build on the fundamentals completed in `Basics/`.
+This directory contains study records for modern C++ language features that build on the fundamentals completed in `basics/`.
 
-Day 01 through Day 13 remain under `Basics/`. Starting with Day 14, study sessions that focus primarily on modern C++ language mechanics are recorded here.
+Day 01 through Day 13 remain under `basics/`. Starting with Day 14, study sessions that focus primarily on modern C++ language mechanics are recorded here.
 
 ## Learning Objectives
 
@@ -30,9 +30,7 @@ modern_cpp/
 ├── day15/
 │   ├── README.md
 │   └── practice.cpp
-├── day16/
-│   └── README.md
-└── day17/
+└── day18/
     └── README.md
 ```
 
@@ -83,16 +81,15 @@ Records:
 - [x] Namespace aliases
 - [x] Argument-dependent lookup (ADL)
 - [x] Qualified vs. unqualified function calls
-- [ ] Continue template deduction rules
 - [x] Class templates — introductory practice
-- [x] Linked-list nodes and list management — introductory practice
-- [x] Array accumulation and pointer arithmetic — introductory practice
-- [x] Automatic variable type deduction with `auto`
-- [x] Expression types with `decltype`
-- [x] `decltype(auto)` and reference preservation
-- [x] Dependent type aliases (`using` and `typename`)
-- [x] Preserving `operator[]` return types — introductory practice
-- [ ] Custom iterators — further practice
+- [x] Class template argument deduction (CTAD)
+- [x] Member initializer lists — review
+- [x] `std::initializer_list`, dynamic arrays, and `std::copy` — review
+- [x] Full class template specialization — introductory practice
+- [x] Constructor/setter validation — introductory practice
+- [ ] Bitwise operations and bit masks
+- [ ] `vector<bool>` specialization and proxy objects
+- [ ] Further template deduction rules
 - [ ] Copy semantics
 - [ ] Move semantics in greater depth
 - [ ] Rule of Zero / Rule of Five
@@ -102,15 +99,12 @@ Records:
 
 - [Day 14 — Function Templates and Forwarding References](day14_function_templates/)
 - [Day 15 — Templates, Namespaces, and ADL](day15/)
-- [Day 16 — Class Templates and Array Accumulation](day16/)
-- [Day 17 — Type Deduction and Type Definition](day17/)
+- [Day 18 — Class Template Argument Deduction and Full Specialization](day18/)
 
 ## Current Progress
 
-**Latest recorded day:** Day 17
+**Current day:** Day 18
 
-**Latest recorded topic:** Type deduction and type definition (`auto`, `decltype`, `decltype(auto)`, and dependent type aliases)
+**Current topic:** Class template argument deduction and full specialization, with a Forge-inspired `CellProperty` exercise.
 
-**Next milestone:** Continue type deduction and type definitions, with further iterator practice as needed.
-
-**Textbook progress:** Completed *명품 C++ 프로그래밍* and resumed *Modern C++: Learn Only What You Need*.
+**Next milestone:** Practice bitwise operations, then revisit the `vector<bool>` and proxy class example.
