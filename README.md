@@ -196,7 +196,14 @@ Be able to choose and use standard-library containers and algorithms without rei
 - [x] Namespaces and basic name lookup — introductory practice
 - [x] Namespace aliases — introductory practice
 - [x] Argument-dependent lookup (ADL) — introductory practice
-- [ ] Class templates
+- [x] Class templates — introductory practice
+- [x] Singly linked lists using class templates — introductory practice
+- [x] Array accumulation using pointer ranges — introductory practice
+- [x] Automatic variable type deduction with `auto`
+- [x] Expression types with `decltype`
+- [x] Exact type deduction with `decltype(auto)` — introductory practice
+- [x] Dependent type aliases in class templates
+- [x] Preserving `operator[]` return types — introductory practice
 - [ ] Lambda expressions
 - [ ] Error handling design
 - [ ] Basic automated testing
@@ -479,8 +486,10 @@ cpp20_practice/
 ├── modern_cpp/
 │   ├── README.md
 │   ├── day14_function_templates/
-│   ├── day15/
-│   └── day18/
+│   ├── day15_Templates, Namespaces, and ADL/
+│   ├── day16_class_templates/
+│   ├── day17_Type Deduction and Type Definition/
+│   └── day18_Class Template Argument Deduction and Full Specialization/
 │       └── README.md
 │
 ├── coding_test/
@@ -576,6 +585,12 @@ Completed introductory topics include:
 - argument-dependent lookup (ADL),
 - perfect forwarding with `std::forward`,
 - ordinary rvalue references,
+- class templates and linked-list nodes,
+- linked-list construction, appending, and destruction,
+- array accumulation using pointer ranges,
+- automatic variable type deduction and expression types,
+- `decltype(auto)` and dependent type aliases,
+- return-type preservation in a vector wrapper,
 - class template argument deduction (CTAD),
 - member initializer lists and dynamic array allocation review,
 - `std::initializer_list` and `std::copy` review,
@@ -623,8 +638,10 @@ Detailed study logs are split by learning stage.
 ### Modern C++
 
 - [Day 14 — Function Templates and Forwarding References](modern_cpp/day14_function_templates/)
-- [Day 15 — Templates, Namespaces, and ADL](modern_cpp/day15/)
-- [Day 18 — Class Template Argument Deduction and Full Specialization](modern_cpp/day18/)
+- [Day 15 — Templates, Namespaces, and ADL](modern_cpp/day15_Templates%2C%20Namespaces%2C%20and%20ADL/)
+- [Day 16 — Class Templates and Array Accumulation](modern_cpp/day16_class_templates/)
+- [Day 17 — Type Deduction and Type Definition](modern_cpp/day17_Type%20Deduction%20and%20Type%20Definition/)
+- [Day 18 — Class Template Argument Deduction and Full Specialization](modern_cpp/day18_Class%20Template%20Argument%20Deduction%20and%20Full%20Specialization/)
 
 Coding-test progress is maintained separately in:
 
