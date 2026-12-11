@@ -12,7 +12,14 @@ I have previous experience with C and Python, and I am rebuilding my programming
 | [Python](Python/) | Python fundamentals, coding tests, and NumPy practice in scripts and notebooks. |
 | [AI](AI/) | Machine learning, deep learning, and PyTorch study. |
 | [Computer_Science](Computer_Science/) | Computer architecture, operating systems, and computer networks. |
-| [Projects](Projects/) | [Forge](Projects/Forge/) and standalone experiments. |
+| [Projects](Projects/) | [Forge](Projects/Forge/), [RailFlow](https://github.com/rkfnthans/railflow), and standalone experiments. |
+
+## RailFlow capstone project
+
+RailFlow is a three-car rail crowding and boarding guidance prototype. I developed software for its sensor and camera data and prepared the wiring schematic for the pressure sensors and platform LEDs. The report includes the circuit diagram, bench results, and limitations observed during testing.
+
+- [RailFlow source code and demo instructions](https://github.com/rkfnthans/railflow)
+- [English project report with wiring schematic (PDF)](https://github.com/rkfnthans/railflow/blob/main/output/pdf/RailFlow_Project_Report_EN.pdf)
 
 ## Local setup
 
