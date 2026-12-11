@@ -100,19 +100,19 @@ Records:
 
 ## Learning Log
 
-- [Day 01 — First C++20 Practice Session](day_01/)
-- [Day 02 — File, Stream, and Filesystem Practice](day_02/)
-- [Day 03 — Smart Pointer and Dynamic Memory Introduction](day_03/)
-- [Day 04 — Pointer and Dynamic Memory Review](day_04/)
-- [Day 05 — NPC Daily Life Simulation](day_05/)
-- [Day 06 — C++ Fundamentals Review and Exercises](day_06/)
-- [Day 07 — Exception Handling](day_07/)
-- [Day 08 — Members and Constructors](day_08/)
-- [Day 09 — User-Defined Literals and Object Creation](day_09/)
-- [Day 10 — RAII, shared_ptr, and Custom Deleters](day_10/)
-- [Day 11 — Member Access and Reference-Qualified Operators](day_11/)
-- [Day 12 — Operator Overloading Design](day_12/)
-- [Day 13 — Polynomial and Rational Practice](day_13/)
+- [Day 01 — First C++20 Practice Session](day01_Basic_C%2B%2B/)
+- [Day 02 — File, Stream, and Filesystem Practice](day02/)
+- [Day 03 — Smart Pointer and Dynamic Memory Introduction](day03/)
+- [Day 04 — Pointer and Dynamic Memory Review](day04/)
+- [Day 05 — NPC Daily Life Simulation](day05/)
+- [Day 06 — C++ Fundamentals Review and Exercises](day06/)
+- [Day 07 — Exception Handling](day07/)
+- [Day 08 — Members and Constructors](day08/)
+- [Day 09 — User-Defined Literals and Object Creation](day09/)
+- [Day 10 — RAII, shared_ptr, and Custom Deleters](day10/)
+- [Day 11 — Member Access and Reference-Qualified Operators](day11/)
+- [Day 12 — Operator Overloading Design](day12/)
+- [Day 13 — Polynomial and Rational Practice](day13/)
 
 ## Day 05 Milestone
 

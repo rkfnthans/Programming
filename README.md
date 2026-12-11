@@ -1,8 +1,31 @@
-# C++20 Practice
+# Programming
 
-This repository is the top-level study workspace for building practical C++20 programming ability, algorithmic problem-solving skills, software-engineering fundamentals, and the technical foundation needed for larger simulation projects.
+This repository brings together my C++, Python, AI, and computer science studies, coding-test practice, and personal projects. Forge is my physics simulation project and a step toward building a game world engine that combines simulation, Python tooling, and AI agents.
 
 I have previous experience with C and Python, and I am rebuilding my programming foundation in modern C++ step by step while separately practicing coding-test problems and applied programs.
+
+## Workspace
+
+| Directory | Purpose |
+| --- | --- |
+| [C++](C%2B%2B/) | C++20 fundamentals and daily study, coding tests, data structures, and algorithms. |
+| [Python](Python/) | Python fundamentals, coding tests, and NumPy practice in scripts and notebooks. |
+| [AI](AI/) | Machine learning, deep learning, and PyTorch study. |
+| [Computer_Science](Computer_Science/) | Computer architecture, operating systems, and computer networks. |
+| [Projects](Projects/) | [Forge](Projects/Forge/) and standalone experiments. |
+
+## Local setup
+
+From the repository root on macOS, create the Python environment and install the notebook packages and CMake.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r Python/requirements.txt cmake
+```
+
+Open the repository root in VS Code and install the workspace-recommended extensions. Use **Python: Select Interpreter** to select `.venv/bin/python` for scripts. In a notebook, use **Select Kernel** and choose the same `.venv` environment. Notebook checkpoints, the virtual environment, and build outputs stay local.
+
+To build a standalone C++ exercise in VS Code, open its source file and run the default build task. See the [Forge README](Projects/Forge/) for the CMake target and current build status.
 
 ---
 
@@ -321,7 +344,7 @@ Build a simulation-engine prototype that can serve as a technical bridge to the 
 Coding-test practice is maintained separately under:
 
 ```text
-coding_test/
+C++/Coding_Test/
 ```
 
 The purpose is to develop algorithm-selection ability, complexity awareness, and implementation speed.
@@ -329,7 +352,7 @@ The purpose is to develop algorithm-selection ability, complexity awareness, and
 Problems are organized by source type.
 
 ```text
-coding_test/
+C++/Coding_Test/
 ├── README.md
 ├── books/
 │   └── programmers/
@@ -476,32 +499,37 @@ syntax
 # Repository Structure
 
 ```text
-cpp20_practice/
+Programming/
 ├── README.md
 ├── .gitignore
-│
-├── basics/
-├── classes/
-├── stl/
-├── modern_cpp/
-│   ├── README.md
-│   ├── day14_function_templates/
-│   ├── day15_Templates, Namespaces, and ADL/
-│   ├── day16_class_templates/
-│   ├── day17_Type Deduction and Type Definition/
-│   └── day18_Class Template Argument Deduction and Full Specialization/
-│       └── README.md
-│
-├── coding_test/
-│   ├── README.md
-│   ├── books/
-│   │   └── programmers/
-│   │       ├── README.md
-│   │       └── 01_array/
-│   └── platforms/
-│
-├── mini_projects/
-└── ...
+├── .git/
+├── .vscode/
+├── C++/
+│   ├── Modern_CPP/
+│   │   ├── Basics/
+│   │   └── day14 … day18/
+│   ├── Coding_Test/
+│   │   ├── books/
+│   │   └── platforms/
+│   ├── Data_Structures/
+│   └── Algorithms/
+├── Python/
+│   ├── Basics/
+│   ├── Coding_Test/
+│   ├── NumPy/
+│   └── requirements.txt
+├── AI/
+│   ├── Machine_Learning/
+│   ├── Deep_Learning/
+│   └── PyTorch/
+├── Computer_Science/
+│   ├── Computer_Architecture/
+│   ├── Operating_Systems/
+│   └── Computer_Networks/
+└── Projects/
+    ├── Forge/
+    │   └── forge_sim/
+    └── Experiments/
 ```
 
 The structure will be expanded gradually as each study area grows.
@@ -610,7 +638,7 @@ Completed introductory topics include:
 **Latest source file:**
 
 ```text
-coding_test/books/programmers/01_array/p01_sort_array.cpp
+C++/Coding_Test/books/programmers/01_array/p01_sort_array.cpp
 ```
 
 ---
@@ -620,6 +648,8 @@ coding_test/books/programmers/01_array/p01_sort_array.cpp
 Detailed study logs are split by learning stage.
 
 ### Basics
+
+See the [C++ Fundamentals learning log](C%2B%2B/Modern_CPP/Basics/) for the individual study files.
 
 - Day 01 — First C++20 Practice Session
 - Day 02 — File, Stream, and Filesystem Practice
@@ -637,17 +667,13 @@ Detailed study logs are split by learning stage.
 
 ### Modern C++
 
-- [Day 14 — Function Templates and Forwarding References](modern_cpp/day14_function_templates/)
-- [Day 15 — Templates, Namespaces, and ADL](modern_cpp/day15_Templates%2C%20Namespaces%2C%20and%20ADL/)
-- [Day 16 — Class Templates and Array Accumulation](modern_cpp/day16_class_templates/)
-- [Day 17 — Type Deduction and Type Definition](modern_cpp/day17_Type%20Deduction%20and%20Type%20Definition/)
-- [Day 18 — Class Template Argument Deduction and Full Specialization](modern_cpp/day18_Class%20Template%20Argument%20Deduction%20and%20Full%20Specialization/)
+- [Day 14 — Function Templates and Forwarding References](C%2B%2B/Modern_CPP/day14_function_templates/)
+- [Day 15 — Templates, Namespaces, and ADL](C%2B%2B/Modern_CPP/day15_Templates%2C%20Namespaces%2C%20and%20ADL/)
+- [Day 16 — Class Templates and Array Accumulation](C%2B%2B/Modern_CPP/day16_class_templates/)
+- [Day 17 — Type Deduction and Type Definition](C%2B%2B/Modern_CPP/day17_Type%20Deduction%20and%20Type%20Definition/)
+- [Day 18 — Class Template Argument Deduction and Full Specialization](C%2B%2B/Modern_CPP/day18_Class%20Template%20Argument%20Deduction%20and%20Full%20Specialization/)
 
-Coding-test progress is maintained separately in:
-
-```text
-coding_test/books/programmers/README.md
-```
+See the [Programmers coding-test book log](C%2B%2B/Coding_Test/books/programmers/) for coding-test progress.
 
 ---
 

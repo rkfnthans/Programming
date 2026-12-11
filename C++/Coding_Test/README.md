@@ -9,7 +9,7 @@ The goal is to build problem-solving ability alongside Modern C++ study while ke
 Problems are organized by **source type**, not by study day.
 
 ```text
-coding_test/
+Coding_Test/
 ├── README.md
 ├── books/
 │   ├── programmers/

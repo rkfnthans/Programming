@@ -11,7 +11,7 @@ programmers/
 ├── README.md
 ├── 01_array/
 │   ├── p01_sort_array.cpp
-│   └── p02_array_control.cpp
+│   └── p02_sort_control.cpp
 ├── 02_stack/
 ├── 03_queue/
 └── ...
@@ -85,7 +85,7 @@ is enough.
 **Latest file:**
 
 ```text
-01_array/p02_array_control.cpp
+01_array/p02_sort_control.cpp
 ```
 
 ### Concepts encountered so far

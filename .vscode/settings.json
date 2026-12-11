@@ -1,0 +1,7 @@
+{
+    "cmake.sourceDirectory": "${workspaceFolder}/Projects/Forge/forge_sim",
+    "cmake.buildDirectory": "${workspaceFolder}/build/forge",
+    "cmake.cmakePath": "${workspaceFolder}/.venv/bin/cmake",
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv",
+    "python.terminal.activateEnvironment": true
+}

@@ -1,8 +1,8 @@
 # Modern C++
 
-This directory contains study records for modern C++ language features that build on the fundamentals completed in `basics/`.
+This directory contains study records for modern C++ language features that build on the fundamentals completed in [Basics](Basics/).
 
-Day 01 through Day 13 remain under `basics/`. Starting with Day 14, study sessions that focus primarily on modern C++ language mechanics are recorded here.
+Day 01 through Day 13 are under `Basics/`. Starting with Day 14, study sessions that focus primarily on modern C++ language mechanics are recorded here.
 
 ## Learning Objectives
 
@@ -21,8 +21,9 @@ This stage focuses on:
 ## Study Structure
 
 ```text
-modern_cpp/
+Modern_CPP/
 ├── README.md
+├── Basics/
 ├── day14_function_templates/
 │   ├── README.md
 │   └── practice.cpp

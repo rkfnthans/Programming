@@ -23,3 +23,55 @@ cmake-build-*/
 
 # VS Code local settings
 .vscode/
+!/.vscode/
+/.vscode/*
+!/.vscode/extensions.json
+!/.vscode/settings.json
+!/.vscode/tasks.json
+
+# C++ libraries, build metadata, and local executables
+*.a
+*.so
+*.dylib
+*.dll
+*.lib
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+CTestTestfile.cmake
+cmake_install.cmake
+compile_commands.json
+/C++/Modern_CPP/day19/forge_heat_proxy
+
+# Python environments, bytecode, and tool caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+dist/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Other macOS metadata
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+
+# Local credentials and environment files
+.env
+.env.*
+.secrets/
+.netrc
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
