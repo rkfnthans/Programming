@@ -1,4 +1,3 @@
-
 # macOS
 .DS_Store
 
@@ -8,7 +7,9 @@
 
 # Compiled executables
 main
+!main/
 practice
+!practice/
 main_app
 practice_app
 *.out
@@ -46,6 +47,8 @@ compile_commands.json
 # Python environments, bytecode, and tool caches
 .venv/
 venv/
+.tox/
+.nox/
 __pycache__/
 *.py[cod]
 *.egg-info/
@@ -55,8 +58,53 @@ __pycache__/
 .coverage
 dist/
 
-# Jupyter Notebook checkpoints
+# Jupyter Notebook checkpoints and local configuration
 .ipynb_checkpoints/
+.jupyter/
+.ipython/
+
+# R and RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+Rplots.pdf
+renv/library/
+renv/staging/
+
+# MATLAB and Simulink
+*.asv
+*.m~
+*.mex*
+*.slxc
+slprj/
+codegen/
+
+# Java, Maven and Gradle (keep source trees and the Gradle wrapper)
+*.class
+*.jar
+!gradle-wrapper.jar
+*.war
+*.ear
+.gradle/
+target/
+out/
+hs_err_pid*
+
+# Restricted coursework and local data
+/Coursework/**/private/
+/Coursework/**/materials/
+/Coursework/**/exams/
+/Coursework/**/data/raw/
+/Coursework/**/*.pdf
+/Coursework/**/*.ppt*
+/Coursework/**/*.doc*
+/Coursework/**/*.hwp*
+/Coursework/**/*.zip
+
+# Independent local checkout with its own Git history
+/Projects/railflow/
 
 # Other macOS metadata
 .AppleDouble

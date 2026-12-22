@@ -1,6 +1,6 @@
 # Programming
 
-This repository brings together my C++, Python, AI, and computer science studies, coding-test practice, and personal projects. Forge is my physics simulation project and a step toward building a game world engine that combines simulation, Python tooling, and AI agents.
+This repository brings together my independent C++ and Python studies, coding-test practice, university coursework, and personal projects. Forge is my physics simulation project and a step toward building a game world engine that combines simulation, Python tooling, and AI agents.
 
 I have previous experience with C and Python, and I am rebuilding my programming foundation in modern C++ step by step while separately practicing coding-test problems and applied programs.
 
@@ -8,11 +8,20 @@ I have previous experience with C and Python, and I am rebuilding my programming
 
 | Directory | Purpose |
 | --- | --- |
-| [C++](C%2B%2B/) | C++20 fundamentals and daily study, coding tests, data structures, and algorithms. |
-| [Python](Python/) | Python fundamentals, coding tests, and NumPy practice in scripts and notebooks. |
-| [AI](AI/) | Machine learning, deep learning, and PyTorch study. |
-| [Computer_Science](Computer_Science/) | Computer architecture, operating systems, and computer networks. |
-| [Projects](Projects/) | [Forge](Projects/Forge/), [RailFlow](https://github.com/rkfnthans/railflow), and standalone experiments. |
+| [C++](C%2B%2B/) | [Basics, Days 01–13](C%2B%2B/Basics/), [Modern C++, Day 14 onward](C%2B%2B/Modern_CPP/), and [coding tests](C%2B%2B/Coding_Test/). |
+| [Python](Python/) | Personal [language practice](Python/Basics/) and [coding tests](Python/Coding_Test/). |
+| [Coursework](Coursework/) | University exercises and study notes grouped by course and lecture. |
+| [Projects](Projects/) | [Forge](Projects/Forge/), my C++ simulation portfolio project, lives here. [RailFlow](https://github.com/rkfnthans/railflow) has its own repository. |
+
+## University coursework
+
+| Course | Practice |
+| --- | --- |
+| [AI Programming](Coursework/AI_Programming/) | Python scripts and Jupyter notebooks |
+| [Basic Statistics](Coursework/Basic_Statistics/) | R scripts and statistical interpretation |
+| [Numerical Analysis](Coursework/Numerical_Analysis/) | Numerical methods and error analysis |
+| [Intelligent Control](Coursework/Intelligent_Control/) | Controller experiments and simulations |
+| [Java Programming](Coursework/Java_Programming/) | Java exercises and tests |
 
 ## RailFlow capstone project
 
@@ -32,7 +41,16 @@ python3 -m venv .venv
 
 Open the repository root in VS Code and install the workspace-recommended extensions. Use **Python: Select Interpreter** to select `.venv/bin/python` for scripts. In a notebook, use **Select Kernel** and choose the same `.venv` environment. Notebook checkpoints, the virtual environment, and build outputs stay local.
 
-To build a standalone C++ exercise in VS Code, open its source file and run the default build task. See the [Forge README](Projects/Forge/) for the CMake target and current build status.
+For [Basic Statistics](Coursework/Basic_Statistics/), install R separately and check that `Rscript --version` works in the VS Code terminal.
+
+To build a standalone C++ exercise in VS Code, open its source file and run the default build task. For Forge, CMake Tools uses the following paths from the repository root.
+
+```sh
+.venv/bin/cmake -S Projects/Forge/forge_sim -B build/forge
+.venv/bin/cmake --build build/forge
+```
+
+The [Forge README](Projects/Forge/) describes the library target and the unfinished constructor that currently prevents compilation.
 
 ---
 
@@ -507,39 +525,39 @@ syntax
 
 ```text
 Programming/
-├── README.md
-├── .gitignore
-├── .git/
-├── .vscode/
 ├── C++/
+│   ├── Basics/
 │   ├── Modern_CPP/
-│   │   ├── Basics/
-│   │   └── day14 … day18/
-│   ├── Coding_Test/
-│   │   ├── books/
-│   │   └── platforms/
-│   ├── Data_Structures/
-│   └── Algorithms/
+│   └── Coding_Test/
 ├── Python/
 │   ├── Basics/
 │   ├── Coding_Test/
-│   ├── NumPy/
 │   └── requirements.txt
-├── AI/
-│   ├── Machine_Learning/
-│   ├── Deep_Learning/
-│   └── PyTorch/
-├── Computer_Science/
-│   ├── Computer_Architecture/
-│   ├── Operating_Systems/
-│   └── Computer_Networks/
-└── Projects/
-    ├── Forge/
-    │   └── forge_sim/
-    └── Experiments/
+├── Coursework/
+│   ├── AI_Programming/
+│   │   ├── Lecture_01/
+│   │   └── Lecture_02/
+│   ├── Basic_Statistics/
+│   │   ├── Lecture_01/
+│   │   └── Lecture_02/
+│   ├── Numerical_Analysis/
+│   ├── Intelligent_Control/
+│   └── Java_Programming/
+├── Projects/
+│   └── Forge/
+│       └── forge_sim/
+├── .vscode/
+├── .gitignore
+└── README.md
 ```
 
-The structure will be expanded gradually as each study area grows.
+## Adding new work
+
+- For personal study, add a `dayNN_topic/` folder to the relevant language track. Group coding-test solutions by book or platform under that language’s `Coding_Test/`.
+- For university work, follow the [coursework guide](Coursework/) and add a `Lecture_NN/` folder to the course. Keep class notebooks with the course even when they use the same Python environment as personal exercises.
+- For a standalone project, add a directory under `Projects/` with its own build instructions and progress notes.
+
+Future independent study topics include data structures, algorithms, NumPy, machine learning, deep learning, PyTorch, computer architecture, operating systems, and networks. Add topic folders as the first exercises or experiments are ready.
 
 ---
 
@@ -656,7 +674,7 @@ Detailed study logs are split by learning stage.
 
 ### Basics
 
-See the [C++ Fundamentals learning log](C%2B%2B/Modern_CPP/Basics/) for the individual study files.
+See the [C++ Fundamentals learning log](C%2B%2B/Basics/) for the individual study files.
 
 - Day 01 — First C++20 Practice Session
 - Day 02 — File, Stream, and Filesystem Practice
